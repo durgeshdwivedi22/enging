@@ -1,72 +1,16 @@
-# CareerOS – AI Powered Student Career Operating System
+# React + Vite
 
-A futuristic MERN career management platform for engineering students.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## Overview
+Currently, two official plugins are available:
 
-CareerOS provides:
-- premium SaaS-style dashboard
-- study planning and daily routine tools
-- placement and company tracking
-- AI-powered career suggestions
-- habit tracking, analytics, and resume support
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## Tech stack
+## React Compiler
 
-- Frontend: React, Vite, Tailwind CSS, Framer Motion, React Router DOM, Zustand, Recharts, Axios
-- Backend: Node.js, Express, MongoDB, Mongoose, JWT auth
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Installation
+## Expanding the ESLint configuration
 
-### 1. Configure environment
-
-Create `.env` files from the examples:
-
-- `server/.env.example` → `server/.env`
-- `client/.env.example` → `client/.env`
-
-### 2. Install dependencies
-
-```bash
-cd server
-npm install
-
-cd ../client
-npm install
-```
-
-### 3. Run locally
-
-```bash
-cd server
-npm run dev
-
-cd ../client
-npm run dev
-```
-
-Open the frontend at `http://localhost:5173`.
-
-## Deployment
-
-### Frontend
-
-- Deploy `client` to Vercel
-- Use `npm run build`
-- Configure `VITE_API_URL` to point at the deployed backend URL
-
-### Backend
-
-- Deploy `server` to Railway or Render
-- Use `npm run start`
-- Configure environment variables `MONGODB_URI`, `JWT_SECRET`, `CLIENT_URL`
-
-## API
-
-The backend exposes `/api/auth`, `/api/tasks`, `/api/companies`, `/api/materials`, `/api/habits`, `/api/analytics`, `/api/goals`, `/api/ internships`, `/api/resumes`.
-
-## Notes
-
-- Authentication uses JWT token cookies and authorization headers.
-- UI is built to feel futuristic with glassmorphism, motion, charts, and responsive dashboard design.
-"# enging" 
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
